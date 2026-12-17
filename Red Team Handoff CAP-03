@@ -1,0 +1,8 @@
+Challenge A — Ticket Access Bypass (Vulnerable)
+​Issue: Object-level authorization bypass in tickets.access.control.js (vulnerableTicketRead).
+​Impact: Any logged-in user can read any ticket by changing the ID because ownership isn't checked.
+​Challenge B — Unbounded Asset Search (Vulnerable)
+​Issue: Wildcard (%) search bypasses filter boundaries.
+​Impact: Entering % in Asset Search returns all inventory records (Training Notebook 1, Training Notebook 2, Classroom Projector).
+​Challenge C — Operations Summary (Protected / Working)
+​Result: Calling GET /summary as non-admin red properly returns 403 Forbidden (Administrator required), verified in DevTools → Network.
